@@ -1,0 +1,19 @@
+# Development
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+.nyc_output/
+
+# Config
+.eslintrc*
+.prettierrc*
+.editorconfig
+.github/
+.gitignore
+
+# Misc
+*.log
+*.lock
+node_modules/

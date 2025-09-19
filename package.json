@@ -1,0 +1,38 @@
+{
+  "name": "@sarmkadan/rate-limiter",
+  "version": "1.0.0",
+  "description": "Token bucket and sliding window rate limiter - in-memory, per-key, middleware-ready",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "rate-limiter",
+    "throttle",
+    "token-bucket",
+    "sliding-window",
+    "middleware",
+    "api"
+  ],
+  "author": "Vladyslav Zaiets <rutova2@gmail.com> (https://sarmkadan.com)",
+  "license": "MIT",
+  "homepage": "https://sarmkadan.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sarmkadan/rate-limiter"
+  },
+  "bugs": {
+    "url": "https://github.com/Sarmkadan/rate-limiter/issues"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ]
+}
